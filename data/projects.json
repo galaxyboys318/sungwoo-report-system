@@ -1105,8 +1105,13 @@
                 "함흥우"
               ],
               "pct": 5,
-              "memoHistory": [],
-              "memo": "",
+              "memoHistory": [
+                {
+                  "date": "2026-12-01",
+                  "memo": "ERP시스템 관련"
+                }
+              ],
+              "memo": "ERP시스템 관련",
               "history": [
                 {
                   "date": "2026-11-26",
