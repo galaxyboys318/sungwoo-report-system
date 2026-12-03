@@ -1192,12 +1192,17 @@
               "assignees": [
                 "함흥우"
               ],
-              "pct": 20,
+              "pct": 50,
               "history": [
                 {
                   "date": "2026-12-02",
                   "from": 0,
                   "to": 20
+                },
+                {
+                  "date": "2026-12-03",
+                  "from": 20,
+                  "to": 50
                 }
               ],
               "memoHistory": [
