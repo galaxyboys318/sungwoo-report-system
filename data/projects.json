@@ -626,7 +626,14 @@
               "assignees": [
                 "함흥우"
               ],
-              "done": false
+              "done": false,
+              "memoHistory": [
+                {
+                  "date": "2026-12-18",
+                  "memo": "U+그룹웨어 보안관련"
+                }
+              ],
+              "memo": "U+그룹웨어 보안관련"
             }
           ]
         },
