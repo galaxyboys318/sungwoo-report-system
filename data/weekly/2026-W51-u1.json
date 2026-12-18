@@ -1,0 +1,363 @@
+{
+  "weekKey": "2026-W51",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-18",
+  "isoYear": 2026,
+  "isoWeek": 51,
+  "reporter": "함흥우",
+  "team": "솔루션개발팀",
+  "email": "ham318@sungwoobook.com",
+  "sentAt": "2026-12-18T09:25:15.914Z",
+  "sentTo": [
+    "sungwoomb@sungwoobook.com",
+    "p4jyoung@sungwoobook.com",
+    "khs386@sungwoobook.com"
+  ],
+  "aiSummary": "",
+  "weeklyDays": [
+    {
+      "date": "2026-12-14",
+      "entries": [
+        {
+          "timestamp": "2026-12-14T09:09:11.677Z",
+          "reporterEmail": "ham318@sungwoobook.com",
+          "reporterName": "함흥우",
+          "reporterTeam": "솔루션개발팀",
+          "subject": "일일업무보고_솔루션개발팀 함흥우 (12.14)",
+          "body": "1. 기타 / 업무협조\n -. 꼬마생각뒤집기관련\n   1) 영상데이타관련 : 55% 진행\n      → 금일 34권의 수정사항을 반영한 영상을 업데이트하고, 27권과 28권의 영상을 업로드 진행하였습니다. 현재 22개의 영상이 업로드된 상태입니다.\n -. 홈페이지이관준비\n   1) 성우에듀앱관련 : 30% 진행\n      → 성우에듀앱 관련 용역 수행 결과물을 확인한 결과, 현재 앱 이전 및 구글 키 입수가 필요한 것으로 확인하였습니다. 이에 따라 구글 플레이 개발자 계정(법인) 생성을 위한 프로세스(영문 사업자 등록증 > 국제 기업 식별 번호 발급 등)를 진행 중입니다. 준비 절차가 완료된 후 돋움 측에 앱 이전 관련 공문을 발송하도록 하겠습니다.\n -. 사랑해(유아팀신작)관련\n   1) QR코드요청관련 : 완료\n      → QR코드 요청과 관련하여 추가 수정사항을 반영하였습니다.\n이상 업무에 참고하여 주시기 바랍니다.\n\n -함흥우 드림-",
+          "htmlBody": "<!DOCTYPE html>\n<html lang=\"ko\">\n<head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\"></head>\n<body style=\"margin:0;padding:0;background:#f5f6fa;font-family:'Malgun Gothic','맑은 고딕',sans-serif;\">\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#1a73e8;\">\n  <tr><td style=\"padding:14px 28px;\">\n    <span style=\"color:#fff;font-size:15px;font-weight:500;\">도서출판 성우 &nbsp;·&nbsp; 일일업무보고</span>\n  </td></tr>\n</table>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#f5f6fa\" style=\"max-width:860px;margin:20px auto;border-radius:14px;\">\n<tr><td style=\"padding:16px;\">\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#ffffff\" style=\"border-radius:12px;\">\n<tr><td style=\"padding:28px 32px;\">\n\n<p style=\"margin:0 0 24px;font-size:22px;font-weight:500;color:#1a1a2e;\">일일 업무 보고서</p>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:24px;\"><tr>\n  <td width=\"23%\" style=\"background:#f0f4ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고자</p>\n    <p style=\"margin:7px 0 2px;font-size:17px;font-weight:500;color:#1a1a2e;\">함흥우</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">솔루션개발팀</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0fff4;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">오늘 업무</p>\n    <p style=\"margin:7px 0 2px;font-size:32px;font-weight:500;color:#639922;\">3</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">건</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0f7ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고 일자</p>\n    <p style=\"margin:7px 0 2px;font-size:14px;font-weight:500;color:#378ADD;\">2026.12.14</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">오늘</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"25%\" style=\"background:#fff0f0;border-radius:10px;padding:16px 12px;text-align:center;border:1.5px solid #e74c3c;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">가장 빠른 마감</p>\n    <p style=\"margin:7px 0 4px;font-size:26px;font-weight:500;color:#e74c3c;\">-</p>\n    <p style=\"margin:0;font-size:10px;color:#e74c3c;\">기타</p>\n  </td>\n</tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 18px;\">\n<p style=\"margin:0 0 14px;font-size:15px;font-weight:500;color:#1a1a2e;\">프로젝트 진행 현황</p>\n\n      <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;background:#f8fbff;border-radius:10px;border:1.5px solid #c8d8f8;\">\n      <tr><td style=\"padding:14px 18px;\">\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:8px;\">\n          <tr>\n            <td>\n              <span style=\"font-size:14px;font-weight:500;color:#1a1a2e;\">기타</span>\n              <span style=\"margin-left:8px;font-size:10px;background:#e8f0fe;color:#1558b0;padding:2px 7px;border-radius:20px;font-weight:500;\">업무협조</span>\n              \n            </td>\n            <td align=\"right\" style=\"font-size:16px;font-weight:600;color:#4285f4;\">78%</td>\n          </tr>\n        </table>\n        <div style=\"background:#e0e0e0;border-radius:20px;height:6px;overflow:hidden;margin-bottom:12px;\">\n          <div style=\"width:78%;background:#4285f4;height:6px;border-radius:20px;\"></div>\n        </div>\n        \n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">꼬마생각뒤집기관련</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">74%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:74%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">영상데이타관련</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#e67e22;white-space:nowrap;\">55%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:55%;background:#e67e22;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">금일 34권 수정사항 반영 영상 업데이트 및 27권 28권 영상 업로드 진행하였습니다. 현재 22개 영상 업로드 상태 입니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">홈페이지이관준비</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">60%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:60%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">성우에듀앱관련</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#e67e22;white-space:nowrap;\">30%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:30%;background:#e67e22;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">성우에듀앱 관련 용역수행결과물 확인 후 현재 앱 이전 및 구글 키 입수가 필요한 것으로 확인하였습니다. 이에 따라 구글 플레이 개발자 계정(법인) 생성을 위한 프로세스(영문사업자등록증>국제기업식별번호발급 등) 진행 중 입니다. 준비 절차 완료 후 돋움 측에 앱 이전관련 공문 발송하도록 하겠습니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">사랑해(유아팀신작)관련</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">100%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:100%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">QR코드요청관련</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#34a853;white-space:nowrap;\">완료</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:100%;background:#34a853;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">QR코드 요청관련하여 추가 수정사항 반영하였습니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n      </td></tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:4px 0 18px;\">\n<p style=\"margin:0 0 12px;font-size:15px;font-weight:500;color:#1a1a2e;\">보고 내용</p>\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:20px;\">\n  <tr><td style=\"background:#f8f9fa;border-radius:8px;border:0.5px solid #e8e8e8;padding:16px 18px;font-size:13px;line-height:1.9;color:#222;\">\n    <div style=\"padding-left:0px;min-height:1.7em;font-weight:600;color:#1a1a2e;\">1. 기타 / 업무협조</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 꼬마생각뒤집기관련</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 영상데이타관련 : 55% 진행</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ 금일 34권의 수정사항을 반영한 영상을 업데이트하고, 27권과 28권의 영상을 업로드 진행하였습니다. 현재 22개의 영상이 업로드된 상태입니다.</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 홈페이지이관준비</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 성우에듀앱관련 : 30% 진행</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ 성우에듀앱 관련 용역 수행 결과물을 확인한 결과, 현재 앱 이전 및 구글 키 입수가 필요한 것으로 확인하였습니다. 이에 따라 구글 플레이 개발자 계정(법인) 생성을 위한 프로세스(영문 사업자 등록증 > 국제 기업 식별 번호 발급 등)를 진행 중입니다. 준비 절차가 완료된 후 돋움 측에 앱 이전 관련 공문을 발송하도록 하겠습니다.</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 사랑해(유아팀신작)관련</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) QR코드요청관련 : 완료</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ QR코드 요청과 관련하여 추가 수정사항을 반영하였습니다.</div><div style=\"padding-left:0px;min-height:1.7em;font-weight:400;color:#444;\">이상 업무에 참고하여 주시기 바랍니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-함흥우 드림-</div>\n  </td></tr>\n</table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 12px;\">\n<p style=\"margin:0;font-size:11px;color:#aaa;text-align:center;\">이 보고서는 일일보고 자동화 시스템에서 발송되었습니다. &nbsp;·&nbsp; 도서출판 성우 솔루션개발팀</p>\n\n</td></tr></table>\n</td></tr></table>\n\n</body></html>",
+          "sentTo": [
+            "sungwoomb@sungwoobook.com",
+            "p4jyoung@sungwoobook.com",
+            "khs386@sungwoobook.com"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "timestamp": "2026-12-15T09:02:01.317Z",
+          "reporterEmail": "ham318@sungwoobook.com",
+          "reporterName": "함흥우",
+          "reporterTeam": "솔루션개발팀",
+          "subject": "일일업무보고_솔루션개발팀 함흥우 (12.15)",
+          "body": "1. 기타 / 업무협조\n -. 홈페이지 이관 준비\n   1) 성우에듀앱 관련 : 35% 진행\n      → 성우에듀앱 관련하여 금일 관리부 손귀자 부장과 함께 영문 사업자 등록증 등록을 완료하였으며, 국제 기업 식별 번호 발급을 진행 중입니다. 발급 진행 중 자동으로 발급된 번호가 있어 확인 결과 당사 등록 번호로 확인되어 정보 수정 작업을 진행하였습니다. 웹상으로 확인해본 결과, 해당 업체는 각 나라별 파트너를 통해 국가별로 기업 정보를 모으고 있으며, 한국은 신용 평가 회사인 나이스디앤비가 해당 업무를 맡고 있어 자동으로 번호가 붙는 것으로 확인되었습니다. 다만 구글 플레이 개발자 계정은 영문 사업자 등록증과 해당 국제 기업 식별 번호에 적힌 영문 기업명이 일치해야 하므로 수정 작업을 진행하였습니다. 보통 7~14 영업일이 소요되는 것으로 확인되어 차주에 다시 확인해볼 예정입니다.\n -. ERP 내제화 관련\n   1) 업체 데이터 이전 : 50% 진행\n      → 업체 데이터 이전과 관련하여 업체 측의 추가적인 작업이 불가능한 것으로 확인되어 현재 가능한 주문 목록의 엑셀 파일 4종을 연도별로 다운로드한 후 권 이사님께 전달하였습니다. 현재 엑셀 목록 4종에서도 빠진 항목들이 있어 결국 홈페이지에서 가져와야 하는 것으로 확인되었습니다. 데이터 이전 부분은 우선 권 이사님 PC에서 이전 후 검수하는 방향으로 진행하도록 하겠습니다.\n\n이상 업무에 참고하여 주시기 바랍니다.\n\n -함흥우 드림-",
+          "htmlBody": "<!DOCTYPE html>\n<html lang=\"ko\">\n<head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\"></head>\n<body style=\"margin:0;padding:0;background:#f5f6fa;font-family:'Malgun Gothic','맑은 고딕',sans-serif;\">\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#1a73e8;\">\n  <tr><td style=\"padding:14px 28px;\">\n    <span style=\"color:#fff;font-size:15px;font-weight:500;\">도서출판 성우 &nbsp;·&nbsp; 일일업무보고</span>\n  </td></tr>\n</table>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#f5f6fa\" style=\"max-width:860px;margin:20px auto;border-radius:14px;\">\n<tr><td style=\"padding:16px;\">\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#ffffff\" style=\"border-radius:12px;\">\n<tr><td style=\"padding:28px 32px;\">\n\n<p style=\"margin:0 0 24px;font-size:22px;font-weight:500;color:#1a1a2e;\">일일 업무 보고서</p>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:24px;\"><tr>\n  <td width=\"23%\" style=\"background:#f0f4ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고자</p>\n    <p style=\"margin:7px 0 2px;font-size:17px;font-weight:500;color:#1a1a2e;\">함흥우</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">솔루션개발팀</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0fff4;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">오늘 업무</p>\n    <p style=\"margin:7px 0 2px;font-size:32px;font-weight:500;color:#639922;\">2</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">건</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0f7ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고 일자</p>\n    <p style=\"margin:7px 0 2px;font-size:14px;font-weight:500;color:#378ADD;\">2026.12.15</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">오늘</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"25%\" style=\"background:#fff0f0;border-radius:10px;padding:16px 12px;text-align:center;border:1.5px solid #e74c3c;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">가장 빠른 마감</p>\n    <p style=\"margin:7px 0 4px;font-size:26px;font-weight:500;color:#e74c3c;\">-</p>\n    <p style=\"margin:0;font-size:10px;color:#e74c3c;\">기타</p>\n  </td>\n</tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 18px;\">\n<p style=\"margin:0 0 14px;font-size:15px;font-weight:500;color:#1a1a2e;\">프로젝트 진행 현황</p>\n\n      <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;background:#f8fbff;border-radius:10px;border:1.5px solid #c8d8f8;\">\n      <tr><td style=\"padding:14px 18px;\">\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:8px;\">\n          <tr>\n            <td>\n              <span style=\"font-size:14px;font-weight:500;color:#1a1a2e;\">기타</span>\n              <span style=\"margin-left:8px;font-size:10px;background:#e8f0fe;color:#1558b0;padding:2px 7px;border-radius:20px;font-weight:500;\">업무협조</span>\n              \n            </td>\n            <td align=\"right\" style=\"font-size:16px;font-weight:600;color:#4285f4;\">54%</td>\n          </tr>\n        </table>\n        <div style=\"background:#e0e0e0;border-radius:20px;height:6px;overflow:hidden;margin-bottom:12px;\">\n          <div style=\"width:54%;background:#4285f4;height:6px;border-radius:20px;\"></div>\n        </div>\n        \n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">홈페이지이관준비</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">62%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:62%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">성우에듀앱관련</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#e67e22;white-space:nowrap;\">35%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:35%;background:#e67e22;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">성우에듀앱 관련 금일 관리부 손귀자 부장과 함께 영문사업자등록증 등록완료, 국제기업식별번호발급 진행중입니다. 발급 진행 중 자동으로 발급된 번호가 있어 확인결과 당사 등록번호로 확인되어 정보 수정 진행하였습니다. 웹상으로 확인해보니 해당 업체는 각 나라별 파트너를 통해 국가별로 기업정보를 모으는데 한국은 신용평가회사인 나이스디앤비가 해당업무를 맡고 있어 자동으로 번호가 붙는것으로 확인하였습니다. 다만 구글플레이개발자 계정은 영문사업자등록증과 해당 국제기업식별번호에 적힌 영문기업명이 일치해야 해서 수정 작업 진행하였습니다. 보통 7~14영업일까지 소요되는것으로 확인되어 차주에 다시 확인해볼 예정입니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">ERP내제화관련</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">45%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:45%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">업체데이타이전</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#e67e22;white-space:nowrap;\">50%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:50%;background:#e67e22;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">업체데이타 이전관련하여 업체측의 추가적인 작업이 불가능한 것으로 확인되어 현재 가능한 주문목록의 엑셀파일 4종을 연도별로 다운로드 후 권이사님께 전달하였습니다. 현재 엑셀목록 4종에서도 빠진항목들이 있어 결국 홈페이지에서 가져와야 하는것으로 확인되었습니다. 데이타 이전 부분은 우선 권이사님 PC에서 이전 후 검수하는 방향으로 진행하도록 하겠습니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n      </td></tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:4px 0 18px;\">\n<p style=\"margin:0 0 12px;font-size:15px;font-weight:500;color:#1a1a2e;\">보고 내용</p>\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:20px;\">\n  <tr><td style=\"background:#f8f9fa;border-radius:8px;border:0.5px solid #e8e8e8;padding:16px 18px;font-size:13px;line-height:1.9;color:#222;\">\n    <div style=\"padding-left:0px;min-height:1.7em;font-weight:600;color:#1a1a2e;\">1. 기타 / 업무협조</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 홈페이지 이관 준비</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 성우에듀앱 관련 : 35% 진행</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ 성우에듀앱 관련하여 금일 관리부 손귀자 부장과 함께 영문 사업자 등록증 등록을 완료하였으며, 국제 기업 식별 번호 발급을 진행 중입니다. 발급 진행 중 자동으로 발급된 번호가 있어 확인 결과 당사 등록 번호로 확인되어 정보 수정 작업을 진행하였습니다. 웹상으로 확인해본 결과, 해당 업체는 각 나라별 파트너를 통해 국가별로 기업 정보를 모으고 있으며, 한국은 신용 평가 회사인 나이스디앤비가 해당 업무를 맡고 있어 자동으로 번호가 붙는 것으로 확인되었습니다. 다만 구글 플레이 개발자 계정은 영문 사업자 등록증과 해당 국제 기업 식별 번호에 적힌 영문 기업명이 일치해야 하므로 수정 작업을 진행하였습니다. 보통 7~14 영업일이 소요되는 것으로 확인되어 차주에 다시 확인해볼 예정입니다.</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. ERP 내제화 관련</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 업체 데이터 이전 : 50% 진행</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ 업체 데이터 이전과 관련하여 업체 측의 추가적인 작업이 불가능한 것으로 확인되어 현재 가능한 주문 목록의 엑셀 파일 4종을 연도별로 다운로드한 후 권 이사님께 전달하였습니다. 현재 엑셀 목록 4종에서도 빠진 항목들이 있어 결국 홈페이지에서 가져와야 하는 것으로 확인되었습니다. 데이터 이전 부분은 우선 권 이사님 PC에서 이전 후 검수하는 방향으로 진행하도록 하겠습니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:0px;min-height:1.7em;font-weight:400;color:#444;\">이상 업무에 참고하여 주시기 바랍니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-함흥우 드림-</div>\n  </td></tr>\n</table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 12px;\">\n<p style=\"margin:0;font-size:11px;color:#aaa;text-align:center;\">이 보고서는 일일보고 자동화 시스템에서 발송되었습니다. &nbsp;·&nbsp; 도서출판 성우 솔루션개발팀</p>\n\n</td></tr></table>\n</td></tr></table>\n\n</body></html>",
+          "sentTo": [
+            "sungwoomb@sungwoobook.com",
+            "p4jyoung@sungwoobook.com",
+            "khs386@sungwoobook.com"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "timestamp": "2026-12-16T03:36:24.561Z",
+          "reporterEmail": "ham318@sungwoobook.com",
+          "reporterName": "함흥우",
+          "reporterTeam": "솔루션개발팀",
+          "subject": "일일업무보고_솔루션개발팀 함흥우 (12.16)",
+          "body": "1. 기타 / 업무협조\n -. 홈페이지 이관 준비\n   1) 성우에듀앱 관련 : 35% 진행 중입니다. 국제기업식별번호 발급은 7~14 영업일이 소요될 예정이나, 구글플레이 개발자 계정 등록 시 사전 확인을 위해 개인 계정으로 개설을 진행하고 있으며 약관을 확인 중에 있습니다. 약관 확인 및 필요 사항을 확인한 후 국제식별번호 확인 즉시 계정 개설을 진행할 예정입니다.\n\n금일 병원 검사로 인해 일찍 일일 보고 드립니다.\n\n이상 업무에 참고하여 주시기 바랍니다.\n\n -함흥우 드림-",
+          "htmlBody": "<!DOCTYPE html>\n<html lang=\"ko\">\n<head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\"></head>\n<body style=\"margin:0;padding:0;background:#f5f6fa;font-family:'Malgun Gothic','맑은 고딕',sans-serif;\">\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#1a73e8;\">\n  <tr><td style=\"padding:14px 28px;\">\n    <span style=\"color:#fff;font-size:15px;font-weight:500;\">도서출판 성우 &nbsp;·&nbsp; 일일업무보고</span>\n  </td></tr>\n</table>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#f5f6fa\" style=\"max-width:860px;margin:20px auto;border-radius:14px;\">\n<tr><td style=\"padding:16px;\">\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#ffffff\" style=\"border-radius:12px;\">\n<tr><td style=\"padding:28px 32px;\">\n\n<p style=\"margin:0 0 24px;font-size:22px;font-weight:500;color:#1a1a2e;\">일일 업무 보고서</p>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:24px;\"><tr>\n  <td width=\"23%\" style=\"background:#f0f4ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고자</p>\n    <p style=\"margin:7px 0 2px;font-size:17px;font-weight:500;color:#1a1a2e;\">함흥우</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">솔루션개발팀</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0fff4;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">오늘 업무</p>\n    <p style=\"margin:7px 0 2px;font-size:32px;font-weight:500;color:#639922;\">1</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">건</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0f7ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고 일자</p>\n    <p style=\"margin:7px 0 2px;font-size:14px;font-weight:500;color:#378ADD;\">2026.12.16</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">오늘</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"25%\" style=\"background:#fff0f0;border-radius:10px;padding:16px 12px;text-align:center;border:1.5px solid #e74c3c;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">가장 빠른 마감</p>\n    <p style=\"margin:7px 0 4px;font-size:26px;font-weight:500;color:#e74c3c;\">-</p>\n    <p style=\"margin:0;font-size:10px;color:#e74c3c;\">기타</p>\n  </td>\n</tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 18px;\">\n<p style=\"margin:0 0 14px;font-size:15px;font-weight:500;color:#1a1a2e;\">프로젝트 진행 현황</p>\n\n      <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;background:#f8fbff;border-radius:10px;border:1.5px solid #c8d8f8;\">\n      <tr><td style=\"padding:14px 18px;\">\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:8px;\">\n          <tr>\n            <td>\n              <span style=\"font-size:14px;font-weight:500;color:#1a1a2e;\">기타</span>\n              <span style=\"margin-left:8px;font-size:10px;background:#e8f0fe;color:#1558b0;padding:2px 7px;border-radius:20px;font-weight:500;\">업무협조</span>\n              \n            </td>\n            <td align=\"right\" style=\"font-size:16px;font-weight:600;color:#4285f4;\">62%</td>\n          </tr>\n        </table>\n        <div style=\"background:#e0e0e0;border-radius:20px;height:6px;overflow:hidden;margin-bottom:12px;\">\n          <div style=\"width:62%;background:#4285f4;height:6px;border-radius:20px;\"></div>\n        </div>\n        \n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">홈페이지이관준비</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">62%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:62%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">성우에듀앱관련</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#e67e22;white-space:nowrap;\">35%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:35%;background:#e67e22;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">국제기업식별번호 발급 예정은 7~14영업일 소요예정이나 구글플레이개발자 계정 등록 시 사전 확인을 위해 개인계정으로 개설 진행하면서 약관 확인중에 있습니다. 약관확인 및 필요사항 확인 후 국제식별번호 확인 즉시 계정개설 진행할 예정입니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n      </td></tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:4px 0 18px;\">\n<p style=\"margin:0 0 12px;font-size:15px;font-weight:500;color:#1a1a2e;\">보고 내용</p>\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:20px;\">\n  <tr><td style=\"background:#f8f9fa;border-radius:8px;border:0.5px solid #e8e8e8;padding:16px 18px;font-size:13px;line-height:1.9;color:#222;\">\n    <div style=\"padding-left:0px;min-height:1.7em;font-weight:600;color:#1a1a2e;\">1. 기타 / 업무협조</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 홈페이지 이관 준비</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 성우에듀앱 관련 : 35% 진행 중입니다. 국제기업식별번호 발급은 7~14 영업일이 소요될 예정이나, 구글플레이 개발자 계정 등록 시 사전 확인을 위해 개인 계정으로 개설을 진행하고 있으며 약관을 확인 중에 있습니다. 약관 확인 및 필요 사항을 확인한 후 국제식별번호 확인 즉시 계정 개설을 진행할 예정입니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:0px;min-height:1.7em;font-weight:400;color:#444;\">금일 병원 검사로 인해 일찍 일일 보고 드립니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:0px;min-height:1.7em;font-weight:400;color:#444;\">이상 업무에 참고하여 주시기 바랍니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-함흥우 드림-</div>\n  </td></tr>\n</table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 12px;\">\n<p style=\"margin:0;font-size:11px;color:#aaa;text-align:center;\">이 보고서는 일일보고 자동화 시스템에서 발송되었습니다. &nbsp;·&nbsp; 도서출판 성우 솔루션개발팀</p>\n\n</td></tr></table>\n</td></tr></table>\n\n</body></html>",
+          "sentTo": [
+            "sungwoomb@sungwoobook.com",
+            "p4jyoung@sungwoobook.com",
+            "khs386@sungwoobook.com"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "entries": [
+        {
+          "timestamp": "2026-12-17T09:11:09.887Z",
+          "reporterEmail": "ham318@sungwoobook.com",
+          "reporterName": "함흥우",
+          "reporterTeam": "솔루션개발팀",
+          "subject": "일일업무보고_솔루션개발팀 함흥우 (12.17)",
+          "body": "1. 기타 / 업무협조\n -. 홈페이지 이관 준비\n   1) 성우에듀앱 관련 : 35% 진행\n      → 개인 계정 개설 및 약관 확인을 완료하였습니다. 차주에는 회사 계정으로 구글 플레이 개발자 계정 개설 시도를 할 예정입니다.\n -. 사랑해(유아팀 신작) 관련\n   1) 세이펜 영역 지작업 : 40% 진행\n      → 세이펜 영역 지 작업 2종을 완료하였으며, 현재 17종이 완료되었습니다. 차차주에는 20종을 추가 입수할 예정입니다.\n\n이상 업무에 참고하여 주시기 바랍니다.\n\n -함흥우 드림-",
+          "htmlBody": "<!DOCTYPE html>\n<html lang=\"ko\">\n<head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\"></head>\n<body style=\"margin:0;padding:0;background:#f5f6fa;font-family:'Malgun Gothic','맑은 고딕',sans-serif;\">\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#1a73e8;\">\n  <tr><td style=\"padding:14px 28px;\">\n    <span style=\"color:#fff;font-size:15px;font-weight:500;\">도서출판 성우 &nbsp;·&nbsp; 일일업무보고</span>\n  </td></tr>\n</table>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#f5f6fa\" style=\"max-width:860px;margin:20px auto;border-radius:14px;\">\n<tr><td style=\"padding:16px;\">\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#ffffff\" style=\"border-radius:12px;\">\n<tr><td style=\"padding:28px 32px;\">\n\n<p style=\"margin:0 0 24px;font-size:22px;font-weight:500;color:#1a1a2e;\">일일 업무 보고서</p>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:24px;\"><tr>\n  <td width=\"23%\" style=\"background:#f0f4ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고자</p>\n    <p style=\"margin:7px 0 2px;font-size:17px;font-weight:500;color:#1a1a2e;\">함흥우</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">솔루션개발팀</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0fff4;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">오늘 업무</p>\n    <p style=\"margin:7px 0 2px;font-size:32px;font-weight:500;color:#639922;\">2</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">건</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0f7ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고 일자</p>\n    <p style=\"margin:7px 0 2px;font-size:14px;font-weight:500;color:#378ADD;\">2026.12.17</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">오늘</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"25%\" style=\"background:#fff0f0;border-radius:10px;padding:16px 12px;text-align:center;border:1.5px solid #e74c3c;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">가장 빠른 마감</p>\n    <p style=\"margin:7px 0 4px;font-size:26px;font-weight:500;color:#e74c3c;\">-</p>\n    <p style=\"margin:0;font-size:10px;color:#e74c3c;\">기타</p>\n  </td>\n</tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 18px;\">\n<p style=\"margin:0 0 14px;font-size:15px;font-weight:500;color:#1a1a2e;\">프로젝트 진행 현황</p>\n\n      <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;background:#f8fbff;border-radius:10px;border:1.5px solid #c8d8f8;\">\n      <tr><td style=\"padding:14px 18px;\">\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:8px;\">\n          <tr>\n            <td>\n              <span style=\"font-size:14px;font-weight:500;color:#1a1a2e;\">기타</span>\n              <span style=\"margin-left:8px;font-size:10px;background:#e8f0fe;color:#1558b0;padding:2px 7px;border-radius:20px;font-weight:500;\">업무협조</span>\n              \n            </td>\n            <td align=\"right\" style=\"font-size:16px;font-weight:600;color:#4285f4;\">66%</td>\n          </tr>\n        </table>\n        <div style=\"background:#e0e0e0;border-radius:20px;height:6px;overflow:hidden;margin-bottom:12px;\">\n          <div style=\"width:66%;background:#4285f4;height:6px;border-radius:20px;\"></div>\n        </div>\n        \n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">홈페이지이관준비</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">62%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:62%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">성우에듀앱관련</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#e67e22;white-space:nowrap;\">35%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:35%;background:#e67e22;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">개인계정개설 및 약관확인 완료하였습니다. 차주 회사계정으로 구글플레이개발자계정 개설시도 할 예정입니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">사랑해(유아팀신작)관련</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">70%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:70%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">세이펜영역지작업</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#e67e22;white-space:nowrap;\">40%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:40%;background:#e67e22;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">세이펜 영역지 작업 2종 완료하였습니다 현재 17종 완료 입니다. 차차주 20종 추가 입수 할 예정입니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n      </td></tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:4px 0 18px;\">\n<p style=\"margin:0 0 12px;font-size:15px;font-weight:500;color:#1a1a2e;\">보고 내용</p>\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:20px;\">\n  <tr><td style=\"background:#f8f9fa;border-radius:8px;border:0.5px solid #e8e8e8;padding:16px 18px;font-size:13px;line-height:1.9;color:#222;\">\n    <div style=\"padding-left:0px;min-height:1.7em;font-weight:600;color:#1a1a2e;\">1. 기타 / 업무협조</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 홈페이지 이관 준비</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 성우에듀앱 관련 : 35% 진행</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ 개인 계정 개설 및 약관 확인을 완료하였습니다. 차주에는 회사 계정으로 구글 플레이 개발자 계정 개설 시도를 할 예정입니다.</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 사랑해(유아팀 신작) 관련</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 세이펜 영역 지작업 : 40% 진행</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ 세이펜 영역 지 작업 2종을 완료하였으며, 현재 17종이 완료되었습니다. 차차주에는 20종을 추가 입수할 예정입니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:0px;min-height:1.7em;font-weight:400;color:#444;\">이상 업무에 참고하여 주시기 바랍니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-함흥우 드림-</div>\n  </td></tr>\n</table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 12px;\">\n<p style=\"margin:0;font-size:11px;color:#aaa;text-align:center;\">이 보고서는 일일보고 자동화 시스템에서 발송되었습니다. &nbsp;·&nbsp; 도서출판 성우 솔루션개발팀</p>\n\n</td></tr></table>\n</td></tr></table>\n\n</body></html>",
+          "sentTo": [
+            "sungwoomb@sungwoobook.com",
+            "p4jyoung@sungwoobook.com",
+            "khs386@sungwoobook.com"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "entries": [
+        {
+          "timestamp": "2026-12-18T09:25:02.013Z",
+          "reporterEmail": "ham318@sungwoobook.com",
+          "reporterName": "함흥우",
+          "reporterTeam": "솔루션개발팀",
+          "subject": "일일업무보고_솔루션개발팀 함흥우 (12.18)",
+          "body": "1. 기타 / 업무협조\n -. 그룹웨어 관리\n   1) 그룹웨어 보안사항 관련 공지 : 완료\n      → U+그룹웨어 보안 관련 12/22일 업데이트 내용을 전사에 공지하였습니다. 내용은 비밀번호 변경 필수 및 관리자 분류된 계정의 2차 인증(구글 OPT)입니다. U+ 문의 결과 회장님 계정의 경우 12/22일 전 관리자 계정에서 잠시 해제한 뒤 회장님 복귀 시 관리자 계정으로 다시 설정하면 문제 없는 것으로 확인하였습니다.\n -. 영상 관련 업무협조\n   1) 유튜브 저작권 음원 관련 : 완료\n      → 유튜브 영상 업로드 관련 음원 저작권에 대한 메일이 입수되어 담당자인 좌은령 과장에게 내용을 전달하였습니다. 금일 좌은령 과장이 연차인 관계로 저작권 문제가 있는 해당 영상은 제가 잠시 비공개로 전환하였으며, 좌은령 과장이 월요일에 처리할 예정입니다.\n\n이상 업무에 참고하여 주시기 바랍니다.\n\n -함흥우 드림-",
+          "htmlBody": "<!DOCTYPE html>\n<html lang=\"ko\">\n<head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\"></head>\n<body style=\"margin:0;padding:0;background:#f5f6fa;font-family:'Malgun Gothic','맑은 고딕',sans-serif;\">\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#1a73e8;\">\n  <tr><td style=\"padding:14px 28px;\">\n    <span style=\"color:#fff;font-size:15px;font-weight:500;\">도서출판 성우 &nbsp;·&nbsp; 일일업무보고</span>\n  </td></tr>\n</table>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#f5f6fa\" style=\"max-width:860px;margin:20px auto;border-radius:14px;\">\n<tr><td style=\"padding:16px;\">\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"#ffffff\" style=\"border-radius:12px;\">\n<tr><td style=\"padding:28px 32px;\">\n\n<p style=\"margin:0 0 24px;font-size:22px;font-weight:500;color:#1a1a2e;\">일일 업무 보고서</p>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:24px;\"><tr>\n  <td width=\"23%\" style=\"background:#f0f4ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고자</p>\n    <p style=\"margin:7px 0 2px;font-size:17px;font-weight:500;color:#1a1a2e;\">함흥우</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">솔루션개발팀</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0fff4;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">오늘 업무</p>\n    <p style=\"margin:7px 0 2px;font-size:32px;font-weight:500;color:#639922;\">2</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">건</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"23%\" style=\"background:#f0f7ff;border-radius:10px;padding:16px 12px;text-align:center;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">보고 일자</p>\n    <p style=\"margin:7px 0 2px;font-size:14px;font-weight:500;color:#378ADD;\">2026.12.18</p>\n    <p style=\"margin:0;font-size:10px;color:#888;\">오늘</p>\n  </td><td width=\"2%\"></td>\n  <td width=\"25%\" style=\"background:#fff0f0;border-radius:10px;padding:16px 12px;text-align:center;border:1.5px solid #e74c3c;\">\n    <p style=\"margin:0;font-size:11px;color:#666;\">가장 빠른 마감</p>\n    <p style=\"margin:7px 0 4px;font-size:26px;font-weight:500;color:#e74c3c;\">-</p>\n    <p style=\"margin:0;font-size:10px;color:#e74c3c;\">기타</p>\n  </td>\n</tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 18px;\">\n<p style=\"margin:0 0 14px;font-size:15px;font-weight:500;color:#1a1a2e;\">프로젝트 진행 현황</p>\n\n      <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;background:#f8fbff;border-radius:10px;border:1.5px solid #c8d8f8;\">\n      <tr><td style=\"padding:14px 18px;\">\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:8px;\">\n          <tr>\n            <td>\n              <span style=\"font-size:14px;font-weight:500;color:#1a1a2e;\">기타</span>\n              <span style=\"margin-left:8px;font-size:10px;background:#e8f0fe;color:#1558b0;padding:2px 7px;border-radius:20px;font-weight:500;\">업무협조</span>\n              \n            </td>\n            <td align=\"right\" style=\"font-size:16px;font-weight:600;color:#4285f4;\">75%</td>\n          </tr>\n        </table>\n        <div style=\"background:#e0e0e0;border-radius:20px;height:6px;overflow:hidden;margin-bottom:12px;\">\n          <div style=\"width:75%;background:#4285f4;height:6px;border-radius:20px;\"></div>\n        </div>\n        \n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">그룹웨어 관리</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">100%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:100%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">그룹웨어보안사항관련공지</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#34a853;white-space:nowrap;\">완료</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:100%;background:#34a853;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">U+그룹웨어 보안관련 12/22일 업데이트 내용 전사 공지 진행하였습니다. 내용은 비밀번호 변경 필수 및 관리자 분류된 계정의 2차인증(구글OPT) 입니다. U+문의 결과 회장님 계정의 경우 12/22일 전 관리자 계정에서 잠시 해제한 뒤 회장님 복귀 시 관리자 계정으로 다시 설정하면 문제 없는 것으로 확인하였습니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n        <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:10px;\">\n          <tr>\n            <td style=\"font-size:13px;font-weight:500;color:#1a1a2e;padding-bottom:3px;\">영상관련업무협조</td>\n            <td align=\"right\" style=\"font-size:13px;font-weight:600;color:#3498db;padding-bottom:3px;\">50%</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding-bottom:6px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:5px;overflow:hidden;\">\n              <div style=\"width:50%;background:#3498db;height:5px;border-radius:20px;\"></div>\n            </div>\n          </td></tr>\n          \n        <tr><td colspan=\"2\" style=\"padding:4px 0 6px 0;\">\n          <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#fff;border-radius:6px;border:0.5px solid #c8d8f8;padding:6px 10px;\">\n            <tr><td colspan=\"2\" style=\"padding:4px 0 2px;font-size:10px;font-weight:600;color:#4285f4;\">단계별 진행</td></tr>\n            \n          <tr>\n            <td style=\"padding:4px 0 0 14px;font-size:11px;color:#666;\">유튜브저작권음원관련</td>\n            <td align=\"right\" style=\"padding:4px 0 0;font-size:11px;font-weight:500;color:#34a853;white-space:nowrap;\">완료</td>\n          </tr>\n          <tr><td colspan=\"2\" style=\"padding:2px 0 6px 14px;\">\n            <div style=\"background:#e0e0e0;border-radius:20px;height:3px;overflow:hidden;\">\n              <div style=\"width:100%;background:#34a853;height:3px;border-radius:20px;\"></div>\n            </div>\n            <div style=\"font-size:10px;color:#888;padding-left:18px;margin-top:1px;line-height:1.5;\">유튜브 영상 업로드 관련 음원 저작권 관련 메일이 입수되어 담당자인 좌은령 과장에게 내용전달하였습니다. 금일 좌은령 과장이 연차인 관계로 저작권 문제가 있다는 해당영상은 제가 잠시 비공개로 전환하였으며 좌은령과장이 월요일에 처리할 예정입니다.</div>\n          </td></tr>\n          </table>\n        </td></tr>\n        </table>\n      </td></tr></table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:4px 0 18px;\">\n<p style=\"margin:0 0 12px;font-size:15px;font-weight:500;color:#1a1a2e;\">보고 내용</p>\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:20px;\">\n  <tr><td style=\"background:#f8f9fa;border-radius:8px;border:0.5px solid #e8e8e8;padding:16px 18px;font-size:13px;line-height:1.9;color:#222;\">\n    <div style=\"padding-left:0px;min-height:1.7em;font-weight:600;color:#1a1a2e;\">1. 기타 / 업무협조</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 그룹웨어 관리</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 그룹웨어 보안사항 관련 공지 : 완료</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ U+그룹웨어 보안 관련 12/22일 업데이트 내용을 전사에 공지하였습니다. 내용은 비밀번호 변경 필수 및 관리자 분류된 계정의 2차 인증(구글 OPT)입니다. U+ 문의 결과 회장님 계정의 경우 12/22일 전 관리자 계정에서 잠시 해제한 뒤 회장님 복귀 시 관리자 계정으로 다시 설정하면 문제 없는 것으로 확인하였습니다.</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-. 영상 관련 업무협조</div><div style=\"padding-left:18px;min-height:1.7em;font-weight:400;color:#444;\">1) 유튜브 저작권 음원 관련 : 완료</div><div style=\"padding-left:36px;min-height:1.7em;font-weight:400;color:#444;\">→ 유튜브 영상 업로드 관련 음원 저작권에 대한 메일이 입수되어 담당자인 좌은령 과장에게 내용을 전달하였습니다. 금일 좌은령 과장이 연차인 관계로 저작권 문제가 있는 해당 영상은 제가 잠시 비공개로 전환하였으며, 좌은령 과장이 월요일에 처리할 예정입니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:0px;min-height:1.7em;font-weight:400;color:#444;\">이상 업무에 참고하여 주시기 바랍니다.</div><div style=\"min-height:0.6em\">&nbsp;</div><div style=\"padding-left:6px;min-height:1.7em;font-weight:400;color:#444;\">-함흥우 드림-</div>\n  </td></tr>\n</table>\n\n<hr style=\"border:none;border-top:0.5px solid #eee;margin:0 0 12px;\">\n<p style=\"margin:0;font-size:11px;color:#aaa;text-align:center;\">이 보고서는 일일보고 자동화 시스템에서 발송되었습니다. &nbsp;·&nbsp; 도서출판 성우 솔루션개발팀</p>\n\n</td></tr></table>\n</td></tr></table>\n\n</body></html>",
+          "sentTo": [
+            "sungwoomb@sungwoobook.com",
+            "p4jyoung@sungwoobook.com",
+            "khs386@sungwoobook.com"
+          ]
+        }
+      ]
+    }
+  ],
+  "projectSnapshot": {
+    "뒤집기솔루션": {
+      "id": "p1",
+      "tag": "신규사업",
+      "tasks": {
+        "AI 풀이 위젯 개발": {
+          "id": "p1t1",
+          "progress": 67,
+          "weight": 0,
+          "stepsDone": 3,
+          "totalSteps": 6
+        },
+        "마케팅 기획": {
+          "id": "p1t2",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 0
+        },
+        "가격 정책 수립": {
+          "id": "p1t3",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 0
+        },
+        "기획서 작성": {
+          "id": "p1t4",
+          "progress": 35,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 3
+        },
+        "문제집제작관련": {
+          "id": "p1t1788945596881",
+          "progress": 80,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 1
+        }
+      }
+    },
+    "AI활용 생산성개선": {
+      "id": "p2",
+      "tag": "AI활용",
+      "tasks": {
+        "일일보고 자동화 시스템": {
+          "id": "p2t1",
+          "progress": 68,
+          "weight": 0,
+          "stepsDone": 4,
+          "totalSteps": 8
+        },
+        "AI 뉴스레터 자동화": {
+          "id": "p2t2",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 0
+        },
+        "세이펜음원파일작업자동화": {
+          "id": "p2t1786438734307",
+          "progress": 88,
+          "weight": 0,
+          "stepsDone": 4,
+          "totalSteps": 5
+        },
+        "주문대시보드관련": {
+          "id": "p2t1792140470397",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 1
+        },
+        "고도화업무관련": {
+          "id": "p2t1792658020836",
+          "progress": 25,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 1
+        }
+      }
+    },
+    "기타": {
+      "id": "p3",
+      "tag": "업무협조",
+      "tasks": {
+        "알림톡 검수 대응": {
+          "id": "p3t1",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 0
+        },
+        "그룹웨어 관리": {
+          "id": "p3t2",
+          "progress": 100,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 1
+        },
+        "CS대응": {
+          "id": "p3t1781688045449",
+          "progress": 100,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 1
+        },
+        "영상수정업무요청대응(초등팀, 영상팀)": {
+          "id": "p3t1782180873510",
+          "progress": 70,
+          "weight": 0,
+          "stepsDone": 4,
+          "totalSteps": 6
+        },
+        "릴라팝 꿈틀이 영상 카탈로그 변경 진행": {
+          "id": "p3t1784883791224",
+          "progress": 100,
+          "weight": 0,
+          "stepsDone": 2,
+          "totalSteps": 2
+        },
+        "기타 시스템업무": {
+          "id": "p3t1786006256823",
+          "progress": 50,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 2
+        },
+        "꼬마생각뒤집기관련": {
+          "id": "p3t1789548331776",
+          "progress": 73,
+          "weight": 0,
+          "stepsDone": 3,
+          "totalSteps": 7
+        },
+        "영상관련업무협조": {
+          "id": "p3t1789721712053",
+          "progress": 50,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 2
+        },
+        "홈페이지이관준비": {
+          "id": "p3t1790758853600",
+          "progress": 62,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 3
+        },
+        "PHP보안이슈 대응": {
+          "id": "p3t1793002443510",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 1
+        },
+        "해피콜업무이전": {
+          "id": "p3t1795076180156",
+          "progress": 100,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 1
+        },
+        "쿠폰수정": {
+          "id": "p3t1795596652284",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 1
+        },
+        "ERP내제화관련": {
+          "id": "p3t1795683615073",
+          "progress": 45,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 4
+        },
+        "BookStudio관련": {
+          "id": "p3t1796202262834",
+          "progress": 50,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 1
+        },
+        "사랑해(유아팀신작)관련": {
+          "id": "p3t1796982010621",
+          "progress": 70,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 2
+        }
+      }
+    },
+    "AI검색(AEO,MCP)개발": {
+      "id": "p1783586678448",
+      "tag": "단기프로젝트",
+      "tasks": {
+        "AEO-MCP 실행계획서 작성": {
+          "id": "p1783586678448t1783587670198",
+          "progress": 100,
+          "weight": 0,
+          "stepsDone": 2,
+          "totalSteps": 2
+        },
+        "홈페이지 관리업체 협조": {
+          "id": "p1783586678448t1783587815995",
+          "progress": 93,
+          "weight": 0,
+          "stepsDone": 3,
+          "totalSteps": 4
+        },
+        "MCP서버제작": {
+          "id": "p1783586678448t1783588074309",
+          "progress": 0,
+          "weight": 0,
+          "stepsDone": 0,
+          "totalSteps": 0
+        },
+        "AI노출실측 및 모니터링": {
+          "id": "p1783586678448t1783672451487",
+          "progress": 33,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 3
+        },
+        "홈페이지 플랫폼 별 콘솔등록관련": {
+          "id": "p1783586678448t1784103525124",
+          "progress": 100,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 1
+        },
+        "홈페이지세팅": {
+          "id": "p1783586678448t1785229779239",
+          "progress": 90,
+          "weight": 0,
+          "stepsDone": 1,
+          "totalSteps": 2
+        }
+      }
+    },
+    "ERP내제화": {
+      "id": "p1795512018984",
+      "tag": "단기프로젝트",
+      "tasks": {}
+    }
+  },
+  "prevSnapshot": null
+}
