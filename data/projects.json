@@ -968,6 +968,15 @@
               "done": false,
               "memoHistory": [],
               "memo": ""
+            },
+            {
+              "id": "s1797585077771",
+              "name": "유튜브저작권음원관련",
+              "type": "check",
+              "assignees": [
+                "함흥우"
+              ],
+              "done": false
             }
           ]
         },
