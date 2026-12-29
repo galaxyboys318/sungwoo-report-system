@@ -1679,8 +1679,13 @@
                 "함흥우"
               ],
               "pct": 80,
-              "memoHistory": [],
-              "memo": "",
+              "memoHistory": [
+                {
+                  "date": "2026-12-29",
+                  "memo": "AI검색관련"
+                }
+              ],
+              "memo": "AI검색관련",
               "history": [
                 {
                   "date": "2026-07-30",
